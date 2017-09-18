@@ -7,6 +7,7 @@
   "version": "1.0.0",
   "description": "a playground",
   "main": "index.js",
+  "private": true,
   "scripts": {
     "start": "webpack-dev-server --open",
     "build": "webpack"
