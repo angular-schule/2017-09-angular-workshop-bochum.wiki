@@ -22,7 +22,9 @@
     "file-loader": "0.11.2",
     "style-loader": "0.18.2",
     "webpack": "3.2.0",
-    "webpack-dev-server": "2.5.1"
+    "webpack-dev-server": "2.5.1",
+    "font-awesome": "^4.6.1",
+    "roboto-fontface": "^0.8.0"
   }
 }
 ```
