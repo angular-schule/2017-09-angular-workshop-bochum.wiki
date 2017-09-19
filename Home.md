@@ -1,5 +1,7 @@
 # Minimale TypeScript-Konfiguration
 
+`tsconfig.json`
+
 ```js
 {
     "compilerOptions": {
