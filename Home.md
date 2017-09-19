@@ -1,3 +1,21 @@
+# Minimale TypeScript-Konfiguration
+
+```js
+{
+    "compilerOptions": {
+        "module": "commonjs",
+        "target": "es5",
+        "noImplicitAny": false,
+        "sourceMap": true,
+        "experimentalDecorators": true,
+        "noEmitOnError": true
+    },
+    "exclude": [
+        "node_modules"
+    ]
+}
+```
+
 # Webpack konfigurieren
 
 ```js
